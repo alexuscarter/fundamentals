@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>001 Type exploration</title>
     <meta
-      name="001 Type exploration"
+      name="description"
       content="A form that takes different types and returns their type."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,45 +29,55 @@
           <h1>Type and coercion explorer</h1>
           <p>Pick a value to see how JavaScript reads it.</p>
         </div>
-        <div class="form-wrapper">
-          <label for="select" id="input-label">Value </label>
-          <form action="" id="form">
-            <select class="select" id="select" name="fruit" required>
-              <option value="" disabled selected>-- Select an option --</option>
-              <option value="null">null</option>
-              <option value="number">100</option>
-              <option value="string">Orange</option>
-              <option value="one">1</option>
-              <option value="empty">" "</option>
-              <option value="true">true</option>
-              <option value="false">false</option>
-              <option value="undefined">undefined</option>
-              <option value="NaN">NaN</option>
-            </select>
+        <div class="wrapper">
+          <div class="form-wrapper">
+            <form action="" id="form" class="form">
+              <label for="select" id="input-label">Value </label>
+              <select class="select" id="select" name="fruit" required>
+                <option value="" disabled selected>
+                  -- Select an option --
+                </option>
+                <option value="null">null</option>
+                <option value="number">100</option>
+                <option value="string">Orange</option>
+                <option value="number">1</option>
+                <option value="space">" "</option>
+                <option value="empty">""</option>
+                <option value="true">true</option>
+                <option value="false">false</option>
+                <option value="string">"false"</option>
+                <option value="undefined">undefined</option>
+                <option value="NaN">NaN</option>
+                <option value="zero">0</option>
+                <option value="string">"</option>
+                <option value="array">[]</option>
+                <option value="object">{}</option>
+              </select>
 
-            <button type="submit" class="btn">Explore</button>
-          </form>
+              <button type="submit" class="btn">Explore</button>
+            </form>
+          </div>
+
+          <table class="table">
+            <caption class="caption">
+              Results for
+              <code><span class="results">0</span></code>
+              <span class="chip">truthy</span>
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Check</th>
+                <th scope="col">Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">typeof</th>
+                <td>"string"</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-
-        <table class="table">
-          <caption class="caption">
-            Results for
-            <code><span class="results">0</span> </code>
-            <code> <span class="eyebrow">truthy</span> </code>
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">Check</th>
-              <th scope="col">Result</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">typeof</th>
-              <td>"string"</td>
-            </tr>
-          </tbody>
-        </table>
       </div>
     </main>
 
