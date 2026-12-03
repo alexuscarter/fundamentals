@@ -4,7 +4,6 @@
    text always match: tint (background), line (border), solid (icons, dots),
    ink (text). Every ink passes WCAG AA (4.5:1) on its tint and on white.
    Solids are for icons, dots and borders, never for text.
-   Font: Inter (400, 500, 600).
    Use: link tokens.base.css, then this file, and set <html data-theme="soft">. */
 [data-theme="soft"] {
   color-scheme: light;
