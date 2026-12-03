@@ -104,7 +104,6 @@ main {
 }
 .btn:focus-visible {
   background-color: var(--neo-yellow);
-
   box-shadow: var(--neo-shadow);
 }
 
