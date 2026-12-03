@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-focus);
+  outline-offset: var(--border-width-strong);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100%;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-pill);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-10);
+}
+
+main {
+  padding-block: var(--space-9);
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eyebrow {
+  background-color: var(--tone-violet-tint);
+  color: var(--color-accent-ink);
+  width: max-content;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.eyebrow .dot {
+  background-color: var(--tone-violet-solid);
+}
+
+.dot {
+  height: 0.5em;
+  width: 0.5em;
+  border-radius: var(--radius-pill);
+}
+.checker-form {
+  background-color: var(--color-surface);
+  margin: var(--space-4) auto;
+  border: var(--soft-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.checker-items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.checker-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.checker-item {
+  padding: var(--space-3);
+  display: flex;
+  gap: var(--space-1);
+  flex-direction: column;
+}
+
+.chip {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  border-radius: var(--radius-pill);
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-width) solid currentColor;
+}
+
+.chip.is-success {
+  background-color: var(--tone-green-tint);
+  color: var(--tone-green-ink);
+}
+.chip.is-fail {
+  background-color: var(--tone-rose-tint);
+  color: var(--tone-rose-ink);
+}
+
+.chip.is-success .dot {
+  background-color: var(--tone-green-solid);
+}
+.chip.is-fail .dot {
+  background-color: var(--tone-rose-solid);
+}
+
+button {
+  width: 100%;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+  border: var(--border-width-strong) solid transparent;
+}
+
+button:hover,
+button:focus-visible {
+  background-color: var(--tone-violet-tint);
+  color: var(--tone-violet-ink);
+  border-color: var(--color-focus);
+}
+
+.result-item {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-control);
+  border: var(--soft-border);
+  background-color: var(--color-surface-alt);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.key-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+select {
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--color-line-strong);
+  border-radius: var(--radius-control);
+}
+
+/* Media queries can't use var(), so the breakpoint is a literal. */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  main {
+    padding-block: var(--space-7);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
