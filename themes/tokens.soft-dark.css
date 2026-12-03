@@ -1,0 +1,116 @@
+/* Theme: Soft (dark)
+   The dark version of tokens.soft.css. It uses the same selector and the
+   same token names, so you switch modes by swapping the link only:
+     light: <link rel="stylesheet" href="../template/tokens.soft.css" />
+     dark:  <link rel="stylesheet" href="../template/tokens.soft-dark.css" />
+   Keep <html data-theme="soft"> in both cases.
+   Tones flip: tint is a deep shade of the hue, ink is a light shade.
+   Every ink passes WCAG AA (4.5:1) on its tint and on the surface.
+   Solids are for icons, dots and borders, never for text.
+   Font: Inter (400, 500, 600). */
+[data-theme="soft"] {
+  color-scheme: dark;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
+  --weight-semibold: 600; /* headings */
+
+  /* Shared names (every theme sets these) */
+  --color-canvas: #0f0f12;
+  --color-surface: #17171b;
+  --color-surface-alt: #1d1d22; /* table heads, page bands */
+  --color-surface-sunk: #121215; /* wells */
+  --color-ink: #f4f4f5;
+  --color-ink-muted: #a1a1aa;
+  --color-line: #2a2a31; /* dividers, card borders */
+  --color-line-strong: #70707c; /* input borders: 3:1 or more on surface */
+
+  --color-accent: var(--tone-violet-solid);
+  --color-accent-ink: var(--tone-violet-ink);
+  --color-primary: #a78bfa;
+  --color-on-primary: #17171b;
+  --color-focus: #a78bfa;
+
+  /* Tone families: tint · line · solid · ink */
+  --tone-violet-tint: #231c3b;
+  --tone-violet-line: #46377a;
+  --tone-violet-solid: #8b5cf6;
+  --tone-violet-ink: #c4b5fd;
+
+  --tone-blue-tint: #172338;
+  --tone-blue-line: #2c4a7c;
+  --tone-blue-solid: #3b82f6;
+  --tone-blue-ink: #93c5fd;
+
+  --tone-orange-tint: #2e1d12;
+  --tone-orange-line: #6b3a17;
+  --tone-orange-solid: #f97316;
+  --tone-orange-ink: #fdba74;
+
+  --tone-rose-tint: #2e1519;
+  --tone-rose-line: #6e2532;
+  --tone-rose-solid: #f43f5e;
+  --tone-rose-ink: #fda4af;
+
+  --tone-teal-tint: #12282a;
+  --tone-teal-line: #1f5a55;
+  --tone-teal-solid: #14b8a6;
+  --tone-teal-ink: #5eead4;
+
+  --tone-pink-tint: #2a1630;
+  --tone-pink-line: #622a6e;
+  --tone-pink-solid: #d946ef;
+  --tone-pink-ink: #f0abfc;
+
+  --tone-amber-tint: #2a2112;
+  --tone-amber-line: #5f4a17;
+  --tone-amber-solid: #d4a017;
+  --tone-amber-ink: #fcd34d;
+
+  --tone-cyan-tint: #11252c;
+  --tone-cyan-line: #1d5563;
+  --tone-cyan-solid: #06b6d4;
+  --tone-cyan-ink: #67e8f9;
+
+  --tone-green-tint: #13261a;
+  --tone-green-line: #23562f;
+  --tone-green-solid: #22c55e;
+  --tone-green-ink: #86efac;
+
+  --tone-gray-tint: #222227;
+  --tone-gray-line: #3a3a42;
+  --tone-gray-solid: #71717a;
+  --tone-gray-ink: #d4d4d8;
+
+  /* Meaning, mapped onto families */
+  --color-success: var(--tone-green-ink);
+  --color-warning: var(--tone-amber-ink);
+  --color-danger: var(--tone-rose-ink);
+  --color-info: var(--tone-blue-ink);
+
+  /* Soft shapes (same as light) */
+  --radius-card: 16px;
+  --radius-row: 10px; /* pills, table rows */
+  --radius-control: 10px; /* buttons, inputs */
+  --radius-tag: 6px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --border-width-strong: 2px; /* outlined pills, focus ring */
+  --soft-border: var(--border-width) solid var(--color-line);
+
+  /* Shadows: darker, since light shadows vanish on a dark ground */
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 0.45), 0 2px 6px rgb(0 0 0 / 0.3);
+}
+
+/* Tone hooks: same as the light file, so components work in both modes. */
+[data-theme="soft"] [data-tone="violet"] { --t-tint: var(--tone-violet-tint); --t-line: var(--tone-violet-line); --t-solid: var(--tone-violet-solid); --t-ink: var(--tone-violet-ink); }
+[data-theme="soft"] [data-tone="blue"]   { --t-tint: var(--tone-blue-tint);   --t-line: var(--tone-blue-line);   --t-solid: var(--tone-blue-solid);   --t-ink: var(--tone-blue-ink); }
+[data-theme="soft"] [data-tone="orange"] { --t-tint: var(--tone-orange-tint); --t-line: var(--tone-orange-line); --t-solid: var(--tone-orange-solid); --t-ink: var(--tone-orange-ink); }
+[data-theme="soft"] [data-tone="rose"]   { --t-tint: var(--tone-rose-tint);   --t-line: var(--tone-rose-line);   --t-solid: var(--tone-rose-solid);   --t-ink: var(--tone-rose-ink); }
+[data-theme="soft"] [data-tone="teal"]   { --t-tint: var(--tone-teal-tint);   --t-line: var(--tone-teal-line);   --t-solid: var(--tone-teal-solid);   --t-ink: var(--tone-teal-ink); }
+[data-theme="soft"] [data-tone="pink"]   { --t-tint: var(--tone-pink-tint);   --t-line: var(--tone-pink-line);   --t-solid: var(--tone-pink-solid);   --t-ink: var(--tone-pink-ink); }
+[data-theme="soft"] [data-tone="amber"]  { --t-tint: var(--tone-amber-tint);  --t-line: var(--tone-amber-line);  --t-solid: var(--tone-amber-solid);  --t-ink: var(--tone-amber-ink); }
+[data-theme="soft"] [data-tone="cyan"]   { --t-tint: var(--tone-cyan-tint);   --t-line: var(--tone-cyan-line);   --t-solid: var(--tone-cyan-solid);   --t-ink: var(--tone-cyan-ink); }
+[data-theme="soft"] [data-tone="green"]  { --t-tint: var(--tone-green-tint);  --t-line: var(--tone-green-line);  --t-solid: var(--tone-green-solid);  --t-ink: var(--tone-green-ink); }
+[data-theme="soft"] [data-tone="gray"]   { --t-tint: var(--tone-gray-tint);   --t-line: var(--tone-gray-line);   --t-solid: var(--tone-gray-solid);   --t-ink: var(--tone-gray-ink); }

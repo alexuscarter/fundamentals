@@ -1,0 +1,116 @@
+/* Theme: Soft
+   White ground, near-black text, thin light borders, soft low shadows.
+   Every hue is a family of four tones, so a pill's background, icon and
+   text always match: tint (background), line (border), solid (icons, dots),
+   ink (text). Every ink passes WCAG AA (4.5:1) on its tint and on white.
+   Solids are for icons, dots and borders, never for text.
+   Font: Inter (400, 500, 600).
+   Use: link tokens.base.css, then this file, and set <html data-theme="soft">. */
+[data-theme="soft"] {
+  color-scheme: light;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
+  --weight-semibold: 600; /* headings */
+
+  /* Shared names (every theme sets these) */
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fafafb; /* table heads, page bands */
+  --color-surface-sunk: #f4f4f6; /* wells, hover */
+  --color-ink: #18181b;
+  --color-ink-muted: #6b6b76; /* 5.3:1 on white */
+  --color-line: #ececf0; /* dividers, card borders */
+  --color-line-strong: #8f8f9b; /* input borders: 3.2:1 on white */
+
+  --color-accent: var(--tone-violet-solid);
+  --color-accent-ink: var(--tone-violet-ink);
+  --color-primary: #7c3aed;
+  --color-on-primary: #ffffff; /* 5.7:1 on primary */
+  --color-focus: #7c3aed;
+
+  /* Tone families: tint · line · solid · ink */
+  --tone-violet-tint: #f3efff;
+  --tone-violet-line: #c9b8ff;
+  --tone-violet-solid: #8b5cf6;
+  --tone-violet-ink: #6d28d9;
+
+  --tone-blue-tint: #eaf2ff;
+  --tone-blue-line: #b7d0ff;
+  --tone-blue-solid: #3b82f6;
+  --tone-blue-ink: #1d4ed8;
+
+  --tone-orange-tint: #fff3e8;
+  --tone-orange-line: #ffcf9f;
+  --tone-orange-solid: #f97316;
+  --tone-orange-ink: #c2410c;
+
+  --tone-rose-tint: #ffeef0;
+  --tone-rose-line: #ffc2c9;
+  --tone-rose-solid: #f43f5e;
+  --tone-rose-ink: #be123c;
+
+  --tone-teal-tint: #e6f7f3;
+  --tone-teal-line: #a7e3d4;
+  --tone-teal-solid: #14b8a6;
+  --tone-teal-ink: #0f766e;
+
+  --tone-pink-tint: #fcefff;
+  --tone-pink-line: #f0c2fb;
+  --tone-pink-solid: #d946ef;
+  --tone-pink-ink: #a21caf;
+
+  --tone-amber-tint: #fdf5e3;
+  --tone-amber-line: #f3d89a;
+  --tone-amber-solid: #d4a017;
+  --tone-amber-ink: #a16207;
+
+  --tone-cyan-tint: #e6f7fb;
+  --tone-cyan-line: #a5e1ee;
+  --tone-cyan-solid: #06b6d4;
+  --tone-cyan-ink: #0e7490;
+
+  --tone-green-tint: #eaf8ee;
+  --tone-green-line: #b4e5c2;
+  --tone-green-solid: #22c55e;
+  --tone-green-ink: #15803d;
+
+  --tone-gray-tint: #f4f4f5;
+  --tone-gray-line: #e4e4e7;
+  --tone-gray-solid: #a1a1aa;
+  --tone-gray-ink: #52525b;
+
+  /* Meaning, mapped onto families */
+  --color-success: var(--tone-green-ink);
+  --color-warning: var(--tone-amber-ink);
+  --color-danger: var(--tone-rose-ink);
+  --color-info: var(--tone-blue-ink);
+
+  /* Soft shapes */
+  --radius-card: 16px;
+  --radius-row: 10px; /* pills, table rows */
+  --radius-control: 10px; /* buttons, inputs */
+  --radius-tag: 6px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --border-width-strong: 2px; /* outlined pills, focus ring */
+  --soft-border: var(--border-width) solid var(--color-line);
+
+  /* Shadows: low and soft, for hover and floating layers */
+  --shadow-sm: 0 1px 2px rgb(24 24 27 / 0.05);
+  --shadow-md: 0 8px 24px rgb(24 24 27 / 0.08), 0 2px 6px rgb(24 24 27 / 0.04);
+}
+
+/* Tone hooks: put data-tone="green" (or any family) on an element, then style
+   it with --t-tint, --t-line, --t-solid and --t-ink. One rule then works for
+   every colour, e.g. .pill { background: var(--t-tint); color: var(--t-ink); } */
+[data-theme="soft"] [data-tone="violet"] { --t-tint: var(--tone-violet-tint); --t-line: var(--tone-violet-line); --t-solid: var(--tone-violet-solid); --t-ink: var(--tone-violet-ink); }
+[data-theme="soft"] [data-tone="blue"]   { --t-tint: var(--tone-blue-tint);   --t-line: var(--tone-blue-line);   --t-solid: var(--tone-blue-solid);   --t-ink: var(--tone-blue-ink); }
+[data-theme="soft"] [data-tone="orange"] { --t-tint: var(--tone-orange-tint); --t-line: var(--tone-orange-line); --t-solid: var(--tone-orange-solid); --t-ink: var(--tone-orange-ink); }
+[data-theme="soft"] [data-tone="rose"]   { --t-tint: var(--tone-rose-tint);   --t-line: var(--tone-rose-line);   --t-solid: var(--tone-rose-solid);   --t-ink: var(--tone-rose-ink); }
+[data-theme="soft"] [data-tone="teal"]   { --t-tint: var(--tone-teal-tint);   --t-line: var(--tone-teal-line);   --t-solid: var(--tone-teal-solid);   --t-ink: var(--tone-teal-ink); }
+[data-theme="soft"] [data-tone="pink"]   { --t-tint: var(--tone-pink-tint);   --t-line: var(--tone-pink-line);   --t-solid: var(--tone-pink-solid);   --t-ink: var(--tone-pink-ink); }
+[data-theme="soft"] [data-tone="amber"]  { --t-tint: var(--tone-amber-tint);  --t-line: var(--tone-amber-line);  --t-solid: var(--tone-amber-solid);  --t-ink: var(--tone-amber-ink); }
+[data-theme="soft"] [data-tone="cyan"]   { --t-tint: var(--tone-cyan-tint);   --t-line: var(--tone-cyan-line);   --t-solid: var(--tone-cyan-solid);   --t-ink: var(--tone-cyan-ink); }
+[data-theme="soft"] [data-tone="green"]  { --t-tint: var(--tone-green-tint);  --t-line: var(--tone-green-line);  --t-solid: var(--tone-green-solid);  --t-ink: var(--tone-green-ink); }
+[data-theme="soft"] [data-tone="gray"]   { --t-tint: var(--tone-gray-tint);   --t-line: var(--tone-gray-line);   --t-solid: var(--tone-gray-solid);   --t-ink: var(--tone-gray-ink); }
