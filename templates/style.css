@@ -36,8 +36,8 @@ h1 {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
+  outline: var(--border-width-strong) solid var(--color-focus);
+  outline-offset: var(--border-width-strong);
 }
 
 .skip-link {
@@ -62,6 +62,37 @@ h1 {
 
 main {
   padding-block: var(--space-9);
+}
+
+.dot {
+  height: 0.5em;
+  width: 0.5em;
+  border-radius: var(--radius-pill);
+}
+
+.chip {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  border-radius: var(--radius-pill);
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-width) solid currentColor;
+}
+
+.chip.is-success {
+  background-color: var(--tone-green-tint);
+  color: var(--tone-green-ink);
+}
+.chip.is-fail {
+  background-color: var(--tone-rose-tint);
+  color: var(--tone-rose-ink);
+}
+
+.chip.is-success .dot {
+  background-color: var(--tone-green-solid);
+}
+.chip.is-fail .dot {
+  background-color: var(--tone-rose-solid);
 }
 
 /* Media queries can't use var(), so the breakpoint is a literal. */
