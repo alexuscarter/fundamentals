@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="soft">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>002 Equality in the console</title>
+    <meta name="description" content="A console lesson on == and === in JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../themes/tokens.base.css" />
+    <link rel="stylesheet" href="../themes/tokens.soft.css" />
+    <style>
+      /* Built by Claude. This lesson is JS only: you don't need to edit this page. */
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--color-surface-alt);
+        color: var(--color-ink);
+        font: var(--weight-regular) var(--text-body) / var(--leading-body) var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 44rem; margin-inline: auto; padding: var(--space-8) var(--space-5); }
+      .pill {
+        display: inline-flex; align-items: center; gap: var(--space-2);
+        padding: var(--space-1) var(--space-3);
+        border: var(--border-width) solid var(--t-line);
+        border-radius: var(--radius-pill);
+        background: var(--t-tint); color: var(--t-ink);
+        font-size: var(--text-caption); font-weight: var(--weight-medium);
+      }
+      .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--t-solid); }
+      h1 {
+        margin: var(--space-3) 0 var(--space-2);
+        font-size: var(--text-h2); font-weight: var(--weight-semibold);
+        line-height: var(--leading-tight); letter-spacing: var(--tracking-tight);
+      }
+      .lead { margin: 0 0 var(--space-6); color: var(--color-ink-muted); font-size: var(--text-lead); }
+      ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+      .step {
+        display: flex; gap: var(--space-4); align-items: flex-start;
+        padding: var(--space-5);
+        background: var(--color-surface);
+        border: var(--soft-border);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-sm);
+      }
+      .icon {
+        flex: none; display: grid; place-items: center;
+        width: 44px; height: 44px; border-radius: var(--radius-control);
+        background: var(--t-tint); color: var(--t-ink);
+        border: var(--border-width) solid var(--t-line);
+        font-weight: var(--weight-semibold);
+      }
+      h2 { margin: 0 0 var(--space-1); font-size: var(--text-label); font-weight: var(--weight-semibold); line-height: var(--leading-label); }
+      .step p { margin: 0; color: var(--color-ink-muted); }
+      kbd, code {
+        font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: var(--text-small);
+        padding: 0 var(--space-1); border-radius: var(--radius-tag);
+        background: var(--color-surface-sunk); color: var(--color-ink);
+        border: var(--border-width) solid var(--color-line);
+      }
+      .ops { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-6); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="pill" data-tone="violet">JS lesson 002</span>
+      <h1>Equality in the console</h1>
+      <p class="lead">Everything happens in <code>script.js</code> and the browser console.</p>
+
+      <ol>
+        <li class="step">
+          <span class="icon" data-tone="blue" aria-hidden="true">1</span>
+          <div>
+            <h2>Open the console</h2>
+            <p>Press <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>J</kbd> in Chrome (<kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>C</kbd> in Safari).</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="icon" data-tone="amber" aria-hidden="true">2</span>
+          <div>
+            <h2>Predict first</h2>
+            <p>Write your guess in a comment before each <code>console.log</code>.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="icon" data-tone="teal" aria-hidden="true">3</span>
+          <div>
+            <h2>Save and reload</h2>
+            <p>The script runs each time the page loads. Compare the console with your guesses.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="ops" aria-label="Today's operators">
+        <span class="pill" data-tone="pink">== loose equality</span>
+        <span class="pill" data-tone="cyan">=== strict equality</span>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
