@@ -11,7 +11,7 @@
 [data-theme="soft"] {
   color-scheme: dark;
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Google Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: var(--font-sans);
   --weight-semibold: 600; /* headings */
 
@@ -104,13 +104,63 @@
 }
 
 /* Tone hooks: same as the light file, so components work in both modes. */
-[data-theme="soft"] [data-tone="violet"] { --t-tint: var(--tone-violet-tint); --t-line: var(--tone-violet-line); --t-solid: var(--tone-violet-solid); --t-ink: var(--tone-violet-ink); }
-[data-theme="soft"] [data-tone="blue"]   { --t-tint: var(--tone-blue-tint);   --t-line: var(--tone-blue-line);   --t-solid: var(--tone-blue-solid);   --t-ink: var(--tone-blue-ink); }
-[data-theme="soft"] [data-tone="orange"] { --t-tint: var(--tone-orange-tint); --t-line: var(--tone-orange-line); --t-solid: var(--tone-orange-solid); --t-ink: var(--tone-orange-ink); }
-[data-theme="soft"] [data-tone="rose"]   { --t-tint: var(--tone-rose-tint);   --t-line: var(--tone-rose-line);   --t-solid: var(--tone-rose-solid);   --t-ink: var(--tone-rose-ink); }
-[data-theme="soft"] [data-tone="teal"]   { --t-tint: var(--tone-teal-tint);   --t-line: var(--tone-teal-line);   --t-solid: var(--tone-teal-solid);   --t-ink: var(--tone-teal-ink); }
-[data-theme="soft"] [data-tone="pink"]   { --t-tint: var(--tone-pink-tint);   --t-line: var(--tone-pink-line);   --t-solid: var(--tone-pink-solid);   --t-ink: var(--tone-pink-ink); }
-[data-theme="soft"] [data-tone="amber"]  { --t-tint: var(--tone-amber-tint);  --t-line: var(--tone-amber-line);  --t-solid: var(--tone-amber-solid);  --t-ink: var(--tone-amber-ink); }
-[data-theme="soft"] [data-tone="cyan"]   { --t-tint: var(--tone-cyan-tint);   --t-line: var(--tone-cyan-line);   --t-solid: var(--tone-cyan-solid);   --t-ink: var(--tone-cyan-ink); }
-[data-theme="soft"] [data-tone="green"]  { --t-tint: var(--tone-green-tint);  --t-line: var(--tone-green-line);  --t-solid: var(--tone-green-solid);  --t-ink: var(--tone-green-ink); }
-[data-theme="soft"] [data-tone="gray"]   { --t-tint: var(--tone-gray-tint);   --t-line: var(--tone-gray-line);   --t-solid: var(--tone-gray-solid);   --t-ink: var(--tone-gray-ink); }
+[data-theme="soft"] [data-tone="violet"] {
+  --t-tint: var(--tone-violet-tint);
+  --t-line: var(--tone-violet-line);
+  --t-solid: var(--tone-violet-solid);
+  --t-ink: var(--tone-violet-ink);
+}
+[data-theme="soft"] [data-tone="blue"] {
+  --t-tint: var(--tone-blue-tint);
+  --t-line: var(--tone-blue-line);
+  --t-solid: var(--tone-blue-solid);
+  --t-ink: var(--tone-blue-ink);
+}
+[data-theme="soft"] [data-tone="orange"] {
+  --t-tint: var(--tone-orange-tint);
+  --t-line: var(--tone-orange-line);
+  --t-solid: var(--tone-orange-solid);
+  --t-ink: var(--tone-orange-ink);
+}
+[data-theme="soft"] [data-tone="rose"] {
+  --t-tint: var(--tone-rose-tint);
+  --t-line: var(--tone-rose-line);
+  --t-solid: var(--tone-rose-solid);
+  --t-ink: var(--tone-rose-ink);
+}
+[data-theme="soft"] [data-tone="teal"] {
+  --t-tint: var(--tone-teal-tint);
+  --t-line: var(--tone-teal-line);
+  --t-solid: var(--tone-teal-solid);
+  --t-ink: var(--tone-teal-ink);
+}
+[data-theme="soft"] [data-tone="pink"] {
+  --t-tint: var(--tone-pink-tint);
+  --t-line: var(--tone-pink-line);
+  --t-solid: var(--tone-pink-solid);
+  --t-ink: var(--tone-pink-ink);
+}
+[data-theme="soft"] [data-tone="amber"] {
+  --t-tint: var(--tone-amber-tint);
+  --t-line: var(--tone-amber-line);
+  --t-solid: var(--tone-amber-solid);
+  --t-ink: var(--tone-amber-ink);
+}
+[data-theme="soft"] [data-tone="cyan"] {
+  --t-tint: var(--tone-cyan-tint);
+  --t-line: var(--tone-cyan-line);
+  --t-solid: var(--tone-cyan-solid);
+  --t-ink: var(--tone-cyan-ink);
+}
+[data-theme="soft"] [data-tone="green"] {
+  --t-tint: var(--tone-green-tint);
+  --t-line: var(--tone-green-line);
+  --t-solid: var(--tone-green-solid);
+  --t-ink: var(--tone-green-ink);
+}
+[data-theme="soft"] [data-tone="gray"] {
+  --t-tint: var(--tone-gray-tint);
+  --t-line: var(--tone-gray-line);
+  --t-solid: var(--tone-gray-solid);
+  --t-ink: var(--tone-gray-ink);
+}
