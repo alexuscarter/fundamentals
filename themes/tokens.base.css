@@ -43,4 +43,5 @@
   --blur-glass: 20px; /* backdrop-filter on glass bars and menus */
 
   --container: 70rem;
+  --menu-width: 40rem; /* dropdown / mega menu panels */
 }
