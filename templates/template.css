@@ -63,36 +63,44 @@ h1 {
 main {
   padding-block: var(--space-9);
 }
+header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
 
 .dot {
-  height: 0.5em;
-  width: 0.5em;
+  height: 0.35em;
+  width: 0.35em;
   border-radius: var(--radius-pill);
 }
 
-.chip {
-  display: flex;
+.pill {
+  width: fit-content;
+  display: inline-flex;
   gap: var(--space-1);
   align-items: center;
   border-radius: var(--radius-pill);
   padding: var(--space-1) var(--space-2);
-  border: var(--border-width) solid currentColor;
+  background: var(--t-tint);
+  border: var(--border-width) solid var(--t-line);
+  color: var(--t-ink);
+  font-weight: var(--weight-medium);
 }
 
-.chip.is-success {
-  background-color: var(--tone-green-tint);
-  color: var(--tone-green-ink);
-}
-.chip.is-fail {
-  background-color: var(--tone-rose-tint);
-  color: var(--tone-rose-ink);
+.pill .dot {
+  background-color: var(--t-solid);
 }
 
-.chip.is-success .dot {
-  background-color: var(--tone-green-solid);
+.pill.outlined {
+  border: var(--border-width-strong) solid var(--t-solid);
+  padding: var(--space-1) var(--space-3);
 }
-.chip.is-fail .dot {
-  background-color: var(--tone-rose-solid);
+.pill.tag {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+  border: none;
+  border-radius: var(--radius-tag);
 }
 
 /* Media queries can't use var(), so the breakpoint is a literal. */
