@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-focus);
+  outline-offset: var(--border-width-strong);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100%;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-pill);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-10);
+}
+
+main {
+  padding-block: var(--space-9);
+}
+
+.dot {
+  height: 0.35em;
+  width: 0.35em;
+  border-radius: var(--radius-pill);
+}
+
+.pill {
+  width: fit-content;
+  display: inline-flex;
+  gap: var(--space-1);
+  align-items: center;
+  border-radius: var(--radius-pill);
+  padding: var(--space-1) var(--space-2);
+  background: var(--t-tint);
+  border: var(--border-width) solid var(--t-line);
+  color: var(--t-ink);
+  font-weight: var(--weight-medium);
+}
+
+.pill .dot {
+  background-color: var(--t-solid);
+}
+
+.pill.outlined {
+  border: var(--border-width-strong) solid var(--t-solid);
+  padding: var(--space-1) var(--space-3);
+}
+.pill.tag {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+  border: none;
+  border-radius: var(--radius-tag);
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.status-grid {
+  padding-block: var(--space-5);
+  display: grid;
+  max-width: 32rem;
+  gap: var(--space-5);
+}
+
+.status-grid-item {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.status-row {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.project-title {
+  font-size: var(--text-caption);
+}
+/* Media queries can't use var(), so the breakpoint is a literal. */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  main {
+    padding-block: var(--space-7);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

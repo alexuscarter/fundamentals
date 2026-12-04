@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project name</title>
-    <meta name="description" content="One sentence about this project." />
+    <title>101 Status Pills</title>
+    <meta name="description" content="status pills as components" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,7 +13,7 @@
     />
 
     <link rel="stylesheet" href="../../themes/tokens.base.css" />
-    <link rel="stylesheet" href="../../themes/tokens.soft.css" />
+    <link rel="stylesheet" href="../../themes/tokens.soft-dark.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
 
@@ -22,10 +22,108 @@
 
     <main id="main">
       <div class="container">
-        <h1>Project name</h1>
+        <header>
+          <span class="pill" data-tone="violet">
+            <span class="dot"></span>
+            <span class="project-title">Component 101</span>
+          </span>
+          <h1>Status pills</h1>
+          <p>One pill style, ten colours.</p>
+        </header>
+        <div class="status-grid">
+          <div class="status-grid-item">
+            <h2 class="caption">Status</h2>
+            <div class="status-row">
+              <span class="pill" data-tone="gray">
+                <span class="dot"></span>
+                <span class="pill-label">Queued</span>
+              </span>
+              <span class="pill" data-tone="blue">
+                <span class="dot"></span>
+                <span class="pill-label">Scheduled</span>
+              </span>
+              <span class="pill" data-tone="amber">
+                <span class="dot"></span>
+                <span class="pill-label">In progress</span>
+              </span>
+
+              <span class="pill" data-tone="orange">
+                <span class="dot"></span>
+                <span class="pill-label">Paused</span>
+              </span>
+              <span class="pill" data-tone="pink">
+                <span class="dot"></span>
+                <span class="pill-label">Waiting</span>
+              </span>
+              <span class="pill" data-tone="green">
+                <span class="dot"></span>
+                <span class="pill-label">Ready</span>
+              </span>
+              <span class="pill" data-tone="rose">
+                <span class="dot"></span>
+                <span class="pill-label">High priority</span>
+              </span>
+              <span class="pill" data-tone="cyan">
+                <span class="dot"></span>
+                <span class="pill-label">Reviewing</span>
+              </span>
+              <span class="pill" data-tone="violet">
+                <span class="dot"></span>
+                <span class="pill-label">Draft</span>
+              </span>
+              <span class="pill" data-tone="teal">
+                <span class="dot"></span>
+                <span class="pill-title">Done</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="status-grid-item">
+            <h2 class="caption">Outlined</h2>
+            <div class="status-row">
+              <span class="pill outlined" data-tone="blue">
+                <span class="pill-title">Digital</span>
+              </span>
+              <span class="pill outlined" data-tone="green">
+                <span class="pill-label">Finance</span>
+              </span>
+              <span class="pill outlined" data-tone="violet">
+                <span class="pill-label">Simple</span>
+              </span>
+              <span class="pill outlined" data-tone="amber">
+                <span class="project-title">Fast</span>
+              </span>
+              <span class="pill outlined" data-tone="cyan">
+                <span class="pill-label">Secure</span>
+              </span>
+              <span class="pill outlined" data-tone="teal">
+                <span class="pill-label">Fluid</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="status-grid-item">
+            <h2 class="caption">Tags</h2>
+            <div class="status-row">
+              <span class="pill tag" data-tone="pink">
+                <span class="pill-label">#design</span>
+              </span>
+              <span class="pill tag" data-tone="blue">
+                <span class="pill-label">#frontend</span>
+              </span>
+              <span class="pill tag" data-tone="amber">
+                <span class="pill-label">#research</span>
+              </span>
+              <span class="pill tag" data-tone="teal">
+                <span class="pill-label">#content</span>
+              </span>
+              <span class="pill tag" data-tone="rose">
+                <span class="pill-label">#bug</span>
+              </span>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
-
-    <script src="script.js" defer></script>
   </body>
 </html>
