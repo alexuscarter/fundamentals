@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="soft">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>102: Nav Bar Mega Menu</title>
+    <meta name="description" content="A navbar with a mega menu dropdown" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../../themes/tokens.base.css" />
+    <link rel="stylesheet" href="../../themes/tokens.soft.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <nav>
+        <div class="nav-container padding-global">
+          <span class="nav_icon">F</span>
+
+          <ul class="nav_menu">
+            <li class="nav_item mega-menu-dropdown">
+              <button class="nav_button" type="button">
+                Projects
+                <span class="nav_link-number">05</span>
+                <span class="nav_link-icon" aria-hidden="true">
+                  <svg
+                    width="400"
+                    height="234"
+                    viewBox="0 0 400 234"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M223.57 223.57C210.553 236.587 189.447 236.587 176.43 223.57L9.763 56.9037C-3.25433 43.886 -3.25433 22.7807 9.763 9.763C22.7807 -3.25433 43.886 -3.25433 56.9037 9.763L200 152.86L343.097 9.763C356.113 -3.25433 377.22 -3.25433 390.237 9.763C403.253 22.7807 403.253 43.886 390.237 56.9037L223.57 223.57Z"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+              </button>
+              <div class="mega-menu">
+                <div class="menu_grid">
+                  <div class="menu_column">
+                    <p class="menu_category">Active</p>
+                    <ul class="menu-links">
+                      <li class="menu_link">
+                        <span class="dot" data-tone="rose"></span>
+                        <a href="#">Website redesign</a>
+                      </li>
+                      <li class="menu_link">
+                        <span class="dot" data-tone="teal"></span>
+                        <a href="#">Mobile app</a>
+                      </li>
+                      <li class="menu_link">
+                        <span class="dot" data-tone="orange"></span>
+                        <a href="#">Brand refresh</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="menu_column">
+                    <p class="menu_category">Planning</p>
+                    <ul class="menu-links">
+                      <li class="menu_link">
+                        <span class="dot" data-tone="blue"></span>
+                        <a href="#">User research</a>
+                      </li>
+                      <li class="menu_link">
+                        <span class="dot" data-tone="pink"></span>
+                        <a href="#">Launch plan</a>
+                      </li>
+                      <li class="menu_link">
+                        <a href="#"
+                          >All projects
+                          <span class="icon" aria-hidden="true">↗</span></a
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="menu_column is-last">
+                    <div class="menu_card" data-tone="teal">
+                      <div class="menu_card-element" aria-hidden="true"></div>
+                      <p class="menu_card-element-heading">
+                        Templates are here
+                      </p>
+                      <p>Start a project from one of 20 layouts.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <a class="nav_link" href="#">Team</a>
+            </li>
+            <li>
+              <a class="nav_link" href="#">News</a>
+            </li>
+            <li>
+              <a class="nav_link" href="#">Reports</a>
+            </li>
+          </ul>
+          <div class="button-wrap">
+            <button
+              class="fill-button icon-grow"
+              type="button"
+              data-tone="green"
+            >
+              <span class="icon-circle" aria-hidden="true"
+                ><span class="icon">→</span></span
+              >
+              New
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Decorative shapes so the glass blur has something to blur -->
+      <div class="shapes" aria-hidden="true">
+        <span class="shape shape-1" data-tone="violet"></span>
+        <span class="shape shape-2" data-tone="teal"></span>
+        <span class="shape shape-3" data-tone="orange"></span>
+      </div>
+      <div class="container">
+        <h1>Project name</h1>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
