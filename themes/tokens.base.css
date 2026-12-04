@@ -17,6 +17,7 @@
   --text-body: 1rem;
   --text-label: 1.0625rem; /* 17px: question and panel titles (Figma label/17) */
   --text-lead: 1.125rem;
+  --text-large: 1.1875rem; /* 19px: with --weight-bold this is WCAG "large text", so 3:1 contrast is enough */
   --text-h3: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
   --text-h2: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
   --text-h1: clamp(2.25rem, 1.4rem + 3.5vw, 4rem);
@@ -24,6 +25,7 @@
 
   --weight-regular: 400;
   --weight-medium: 500;
+  --weight-bold: 700;
   --leading-tight: 1.05;
   --leading-snug: 1.2; /* h3, tab labels */
   --leading-label: 1.3; /* --text-label */
@@ -37,6 +39,8 @@
   --dur-slow: 480ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --blur-glass: 20px; /* backdrop-filter on glass bars and menus */
 
   --container: 70rem;
 }

@@ -101,6 +101,13 @@
   /* Shadows: darker, since light shadows vanish on a dark ground */
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
   --shadow-md: 0 8px 24px rgb(0 0 0 / 0.45), 0 2px 6px rgb(0 0 0 / 0.3);
+  --radius-panel: 24px; /* menus and panels under a pill bar */
+
+  /* Glass: inverted in dark mode, so the bar is light glass */
+  --glass-bar: rgb(244 244 245 / 0.88);
+  --on-glass-bar: #17171b;
+  --glass-panel: rgb(23 23 27 / 0.75);
+  --glass-rim: rgb(255 255 255 / 0.08);
 }
 
 /* Tone hooks: same as the light file, so components work in both modes. */

@@ -98,6 +98,14 @@
   /* Shadows: low and soft, for hover and floating layers */
   --shadow-sm: 0 1px 2px rgb(24 24 27 / 0.05);
   --shadow-md: 0 8px 24px rgb(24 24 27 / 0.08), 0 2px 6px rgb(24 24 27 / 0.04);
+  --radius-panel: 24px; /* menus and panels under a pill bar */
+
+  /* Glass: see-through layers for floating bars and menus.
+     Pair with backdrop-filter: blur(var(--blur-glass)). */
+  --glass-bar: rgb(24 24 27 / 0.78); /* the floating pill bar */
+  --on-glass-bar: #ffffff;
+  --glass-panel: rgb(255 255 255 / 0.75); /* menus, panels */
+  --glass-rim: rgb(255 255 255 / 0.9); /* 1px edge on glass */
 }
 
 /* Tone hooks: put data-tone="green" (or any family) on an element, then style
